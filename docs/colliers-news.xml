@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:48:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:51:02 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] 111 N La Cumbre Apartments</title>
       <link>https://www.northmarq.com/transactions/111-n-la-cumbre-apartments</link>
@@ -21,14 +21,6 @@
       <description>Sale — Wichita, KS — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</guid>
       <category>Northmarq</category>
-    </item>
-    <item>
-      <title>[Northmarq] Rise at the Northern</title>
-      <link>https://www.northmarq.com/transactions/rise-northern-sale-2026-07</link>
-      <description>Sale — Phoenix, AZ — $21,700,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/rise-northern-sale-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Northmarq] 4030 Gelber</title>
@@ -647,20 +639,12 @@
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] Select Markets Drive U.S. Office Market Recovery</title>
-      <link>https://www.colliers.com/en/research/nrep-usofc-us-office-market-outlook-report-q3-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usofc-us-office-market-outlook-report-q3-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usofc-us-office-market-outlook-report-q3-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Colliers] Location strategy: From real estate decision to business advantage</title>
-      <link>https://www.colliers.com/en/research/location-strategy-from-real-estate-decision-to-business-advantage</link>
-      <description>https://www.colliers.com/en/research/location-strategy-from-real-estate-decision-to-business-advantage</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/location-strategy-from-real-estate-decision-to-business-advantage</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Kernersville Industrial Property</title>
+      <link>https://www.northmarq.com/transactions/kernersville-industrial-property-debt-debt-equity-sale-2026-10</link>
+      <description>Debt, Debt &amp; Equity, Sale — Kernersville, NC — $26,300,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/kernersville-industrial-property-debt-debt-equity-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Colliers] The Next Dollar: How Generational Spending Shifts Are Reshaping Retail Real Estate</title>
@@ -709,6 +693,22 @@
       <guid isPermaLink="false">https://www.colliers.com/en/research/2027-global-investor-outlook</guid>
       <category>Colliers</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Colliers] Colliers | U.S. Names New Managing Director for Downtown Chicago</title>
+      <link>https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</link>
+      <description>https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</description>
+      <guid isPermaLink="false">https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</guid>
+      <category>Colliers</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Colliers] Colliers | U.S. Names New Brokerage Market Leader for West Florida</title>
+      <link>https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</link>
+      <description>https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</description>
+      <guid isPermaLink="false">https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</guid>
+      <category>Colliers</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
