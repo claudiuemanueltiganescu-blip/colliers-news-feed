@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:36:07 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] 111 N La Cumbre Apartments</title>
       <link>https://www.northmarq.com/transactions/111-n-la-cumbre-apartments</link>
@@ -647,22 +647,6 @@
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] The Next Dollar: How Generational Spending Shifts Are Reshaping Retail Real Estate</title>
-      <link>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-next-dollar-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-next-dollar-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-next-dollar-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Colliers] State of the Industry Report | November 2026</title>
-      <link>https://www.colliers.com/en/research/nrep-usind-colliers-supply-chain-solutions-report-november-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usind-colliers-supply-chain-solutions-report-november-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usind-colliers-supply-chain-solutions-report-november-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[Colliers] Colliers | U.S. names new Market Leader for Chicago, IL</title>
       <link>https://www.colliers.com/en/news/colliers-names-new-market-leader-for-chicago</link>
       <description>https://www.colliers.com/en/news/colliers-names-new-market-leader-for-chicago</description>
@@ -709,6 +693,22 @@
       <guid isPermaLink="false">https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</guid>
       <category>Colliers</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Colliers] The New Economics of Retail Growth: What Will Drive Retail Performance in 2027?</title>
+      <link>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</link>
+      <description>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</description>
+      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</guid>
+      <category>Colliers</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Colliers] Industrial Recovery Gains Momentum Across the Largest U.S. Markets</title>
+      <link>https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</link>
+      <description>https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</description>
+      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</guid>
+      <category>Colliers</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
