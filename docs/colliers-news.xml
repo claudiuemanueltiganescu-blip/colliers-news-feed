@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:57:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:57:16 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] 111 N La Cumbre Apartments</title>
       <link>https://www.northmarq.com/transactions/111-n-la-cumbre-apartments</link>
@@ -21,22 +21,6 @@
       <description>Sale — Wichita, KS — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</guid>
       <category>Northmarq</category>
-    </item>
-    <item>
-      <title>[Northmarq] 4029 Gelber</title>
-      <link>https://www.northmarq.com/transactions/4029-gelber-debt-permanent-loan-fixed-debt-equity-2026-07</link>
-      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Los Angeles, CA — $2,250,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/4029-gelber-debt-permanent-loan-fixed-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Northmarq] 4018 Gelber</title>
-      <link>https://www.northmarq.com/transactions/4018-gelber-debt-permanent-loan-fixed-debt-equity-2026-07</link>
-      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Los Angeles, CA — $1,485,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/4018-gelber-debt-permanent-loan-fixed-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Northmarq] Hyperion Residences</title>
@@ -643,6 +627,22 @@
       <link>https://www.northmarq.com/transactions/vanowen-apartments-sale-2026-10</link>
       <description>Sale — Van Nuys, CA — $5,250,000</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/vanowen-apartments-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Quail Run</title>
+      <link>https://www.northmarq.com/transactions/quail-run-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Moscow Mills, MO — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/quail-run-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Strong Station + The Crossings of Hoover</title>
+      <link>https://www.northmarq.com/transactions/strong-station-crossings-hoover-debt-equity-2026-10</link>
+      <description>Debt &amp; Equity — Madison, AL — $20,140,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/strong-station-crossings-hoover-debt-equity-2026-10</guid>
       <category>Northmarq</category>
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
