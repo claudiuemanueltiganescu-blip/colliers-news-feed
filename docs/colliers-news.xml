@@ -7,45 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:25:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:51:34 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] Union Mill</title>
       <link>https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</link>
       <description>Sale — Wichita, KS — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</guid>
       <category>Northmarq</category>
-    </item>
-    <item>
-      <title>[Northmarq] Northwoods Apartments</title>
-      <link>https://www.northmarq.com/transactions/northwoods-apartments-debt-equity-2026-07</link>
-      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Upland, CA — $34,000,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/northwoods-apartments-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Northmarq] Park at Legacy</title>
-      <link>https://www.northmarq.com/transactions/park-legacy-debt-equity-2026-07</link>
-      <description>Debt &amp; Equity — Plano, TX — $54,000,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/park-legacy-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Northmarq] Atlantic Plaza</title>
-      <link>https://www.northmarq.com/transactions/atlantic-plaza-debt-debt-equity-2026-07</link>
-      <description>Debt, Debt &amp; Equity — Queens, NY — $15,000,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/atlantic-plaza-debt-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Northmarq] 1923 Gates</title>
-      <link>https://www.northmarq.com/transactions/1923-gates-debt-permanent-loan-fixed-debt-equity-2026-07</link>
-      <description>Debt, Construction Loan, Debt &amp; Equity — Redondo Beach, CA — $5,120,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/1923-gates-debt-permanent-loan-fixed-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Northmarq] Villages at Lake Silvercote</title>
@@ -644,6 +612,38 @@
       <link>https://www.northmarq.com/transactions/graham-companies-industrial-portfolio-debt-debt-equity-2026-10</link>
       <description>Debt, Debt &amp; Equity — Miami Lakes, FL — $85,000,000</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/graham-companies-industrial-portfolio-debt-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 215 -10 Hempstead Ave</title>
+      <link>https://www.northmarq.com/transactions/215-10-hempstead-ave-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Queens Village, NY — $1,800,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/215-10-hempstead-ave-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] SoCal 6-Property Multifamily Portfolio</title>
+      <link>https://www.northmarq.com/transactions/socal-6-property-multifamily-portfolio-debt-bridge-loan-2026-10</link>
+      <description>Debt, Bridge Loan — San Francisco, CA — $95,800,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/socal-6-property-multifamily-portfolio-debt-bridge-loan-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Lowe's Ground Lease</title>
+      <link>https://www.northmarq.com/transactions/lowes-ground-lease-sale-2026-10</link>
+      <description>Sale — Kent, WA — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/lowes-ground-lease-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] The Bend Apts</title>
+      <link>https://www.northmarq.com/transactions/bend-apts-sale-2026-10</link>
+      <description>Sale — Clarksville, IN — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/bend-apts-sale-2026-10</guid>
       <category>Northmarq</category>
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
