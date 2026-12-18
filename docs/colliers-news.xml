@@ -7,21 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:51:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:53:45 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] Union Mill</title>
       <link>https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</link>
       <description>Sale — Wichita, KS — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</guid>
       <category>Northmarq</category>
-    </item>
-    <item>
-      <title>[Northmarq] 101 Marietta</title>
-      <link>https://www.northmarq.com/transactions/101-marietta-debt-equity-2026-07</link>
-      <description>Debt &amp; Equity — Atlanta, GA — $50,600,000</description>
-      <guid isPermaLink="false">https://www.northmarq.com/transactions/101-marietta-debt-equity-2026-07</guid>
-      <category>Northmarq</category>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Northmarq] Maple Knoll Apts</title>
@@ -644,6 +636,14 @@
       <link>https://www.northmarq.com/transactions/robert-browning-apartments-sale-2026-10</link>
       <description>Sale — Kansas City, MO — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/robert-browning-apartments-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Village at Grant Square</title>
+      <link>https://www.northmarq.com/transactions/village-grant-square-debt-permanent-loan-fixed-debt-equity-sale-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity, Sale — Omaha, NE — $17,200,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/village-grant-square-debt-permanent-loan-fixed-debt-equity-sale-2026-10</guid>
       <category>Northmarq</category>
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
