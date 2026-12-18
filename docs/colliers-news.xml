@@ -2,18 +2,82 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Colliers + Northmarq (unofficial)</title>
-    <link>https://www.colliers.com/en/countries/united-states/commercial-real-estate-news</link>
+    <link>https://www.colliers.com/en</link>
     <description>Unofficial combined feed: Colliers news/research + Northmarq recent transactions.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:12:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:34:07 +0000</lastBuildDate>
     <item>
       <title>[Northmarq] Union Mill</title>
       <link>https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</link>
       <description>Sale — Wichita, KS — Undisclosed</description>
       <guid isPermaLink="false">https://www.northmarq.com/transactions/union-mill-sale-2026-08-1</guid>
       <category>Northmarq</category>
+    </item>
+    <item>
+      <title>[Northmarq] 101 Marietta</title>
+      <link>https://www.northmarq.com/transactions/101-marietta-debt-equity-2026-07</link>
+      <description>Debt &amp; Equity — Atlanta, GA — $50,600,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/101-marietta-debt-equity-2026-07</guid>
+      <category>Northmarq</category>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Maple Knoll Apts</title>
+      <link>https://www.northmarq.com/transactions/maple-knoll-apts-debt-equity-2026-07</link>
+      <description>Debt &amp; Equity — Westfield, IN — $52,150,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/maple-knoll-apts-debt-equity-2026-07</guid>
+      <category>Northmarq</category>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 7655 San Pedro</title>
+      <link>https://www.northmarq.com/transactions/7655-san-pedro-debt-bridge-loan-construction-loan-debt-equity-2026-07</link>
+      <description>Debt, Bridge Loan, Construction Loan, Debt &amp; Equity — Los Angeles, CA — $10,500,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/7655-san-pedro-debt-bridge-loan-construction-loan-debt-equity-2026-07</guid>
+      <category>Northmarq</category>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 909 Normandie</title>
+      <link>https://www.northmarq.com/transactions/909-normandie-debt-permanent-loan-fixed-debt-equity-2026-08</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Los Angeles, CA — $2,200,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/909-normandie-debt-permanent-loan-fixed-debt-equity-2026-08</guid>
+      <category>Northmarq</category>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 1221-23 N Franklin Street</title>
+      <link>https://www.northmarq.com/transactions/1221-23-n-franklin-street-debt-permanent-loan-fixed-debt-equity-2026-08</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Philadelphia, PA — $1,350,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/1221-23-n-franklin-street-debt-permanent-loan-fixed-debt-equity-2026-08</guid>
+      <category>Northmarq</category>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Sierra Vista Shopping Center</title>
+      <link>https://www.northmarq.com/transactions/sierra-vista-shopping-center-debt-permanent-loan-fixed-debt-equity-2026-08</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Dallas, TX — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/sierra-vista-shopping-center-debt-permanent-loan-fixed-debt-equity-2026-08</guid>
+      <category>Northmarq</category>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Crest at Brier Creek</title>
+      <link>https://www.northmarq.com/transactions/crest-brier-creek-sale-2026-08</link>
+      <description>Sale — Raleigh, NC — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/crest-brier-creek-sale-2026-08</guid>
+      <category>Northmarq</category>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Huntington Office Building</title>
+      <link>https://www.northmarq.com/transactions/huntington-office-building-debt-permanent-loan-fixed-debt-equity-2026-08</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Huntington, NY — $1,175,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/huntington-office-building-debt-permanent-loan-fixed-debt-equity-2026-08</guid>
+      <category>Northmarq</category>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Northmarq] Jeff on 10th</title>
@@ -296,68 +360,292 @@
       <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] 2027 Global Investor Outlook</title>
-      <link>https://www.colliers.com/en/research/2027-global-investor-outlook</link>
-      <description>https://www.colliers.com/en/research/2027-global-investor-outlook</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/2027-global-investor-outlook</guid>
-      <category>Colliers</category>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] At Home Portfolio Tranche I</title>
+      <link>https://www.northmarq.com/transactions/home-portfolio-tranche-i-sale-2026-09</link>
+      <description>Sale — Chicago, IL — $31,850,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/home-portfolio-tranche-i-sale-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] Colliers | U.S. Names New Managing Director for Downtown Chicago</title>
-      <link>https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</link>
-      <description>https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/news/colliers-names-new-managing-director-for-downtown-chicago</guid>
-      <category>Colliers</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Sunsweet Apartments</title>
+      <link>https://www.northmarq.com/transactions/sunsweet-apartments-sale-2026-09</link>
+      <description>Sale — Morgan Hill, CA — $45,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/sunsweet-apartments-sale-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] Colliers | U.S. Names New Brokerage Market Leader for West Florida</title>
-      <link>https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</link>
-      <description>https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/news/colliers-names-new-brokerage-market-leader-for-west-florida</guid>
-      <category>Colliers</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Newark Mixed-Use Building</title>
+      <link>https://www.northmarq.com/transactions/newark-mixed-use-building-debt-permanent-loan-fixed-debt-equity-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Newark, NJ — $1,200,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/newark-mixed-use-building-debt-permanent-loan-fixed-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] The New Economics of Retail Growth: What Will Drive Retail Performance in 2027?</title>
-      <link>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usret-us-retail-report-the-new-economics-of-retail-growth-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] 340 East 86th Street</title>
+      <link>https://www.northmarq.com/transactions/340-east-86th-street-debt-permanent-loan-fixed-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed — New York, NY — $2,500,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/340-east-86th-street-debt-permanent-loan-fixed-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] Industrial Recovery Gains Momentum Across the Largest U.S. Markets</title>
-      <link>https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usind-top-25-industrial-markets-december-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Edgewater Walk Apartments</title>
+      <link>https://www.northmarq.com/transactions/edgewater-walk-apartments-debt-permanent-loan-fixed-debt-equity-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Tinley Park, IL — $12,500,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/edgewater-walk-apartments-debt-permanent-loan-fixed-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] U.S. Largest Office Leases | Q3 2026</title>
-      <link>https://www.colliers.com/en/research/nrep-usofc-us-largest-office-leases-q3-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-usofc-us-largest-office-leases-q3-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-usofc-us-largest-office-leases-q3-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Bronx Apartment Building</title>
+      <link>https://www.northmarq.com/transactions/bronx-apartment-building-debt-permanent-loan-fixed-debt-equity-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Bronx, NY — $2,300,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/bronx-apartment-building-debt-permanent-loan-fixed-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] The Investment Landscape</title>
-      <link>https://www.colliers.com/en/research/nrep-uscm-usind-us-industrial-capital-markets-report-q3-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-uscm-usind-us-industrial-capital-markets-report-q3-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-uscm-usind-us-industrial-capital-markets-report-q3-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] 1550 W. Swift Ave.</title>
+      <link>https://www.northmarq.com/transactions/1550-w-swift-ave-sale-2026-09</link>
+      <description>Sale — Fresno, CA — $2,230,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/1550-w-swift-ave-sale-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Colliers] Healthcare Services Report | Q4 2026</title>
-      <link>https://www.colliers.com/en/research/nrep-ushc-us-healthcare-services-research-report-q4-2026</link>
-      <description>https://www.colliers.com/en/research/nrep-ushc-us-healthcare-services-research-report-q4-2026</description>
-      <guid isPermaLink="false">https://www.colliers.com/en/research/nrep-ushc-us-healthcare-services-research-report-q4-2026</guid>
-      <category>Colliers</category>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Northmarq] Kalakaua Gardens</title>
+      <link>https://www.northmarq.com/transactions/kalakaua-gardens-debt-debt-equity-2026-09</link>
+      <description>Debt, Debt &amp; Equity — Honolulu, HI — $51,140,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/kalakaua-gardens-debt-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Dover Run</title>
+      <link>https://www.northmarq.com/transactions/dover-run-debt-equity-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Dover, PA — $19,100,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/dover-run-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] CityNorth Industrial Park</title>
+      <link>https://www.northmarq.com/transactions/citynorth-industrial-park-debt-equity-equity-2026-09</link>
+      <description>Debt &amp; Equity, Equity — Houston, TX — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/citynorth-industrial-park-debt-equity-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Whisper Hollow Apts</title>
+      <link>https://www.northmarq.com/transactions/whisper-hollow-apts-sale-2026-09</link>
+      <description>Sale — Maryland Heights, MO — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/whisper-hollow-apts-sale-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Glisan Street Station</title>
+      <link>https://www.northmarq.com/transactions/glisan-street-station-debt-permanent-loan-fixed-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed — Portland, OR — $5,100,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/glisan-street-station-debt-permanent-loan-fixed-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Short Pump Village Shopping Center</title>
+      <link>https://www.northmarq.com/transactions/short-pump-village-shopping-center-debt-permanent-loan-fixed-debt-equity-2026-09</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Henrico, VA — $7,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/short-pump-village-shopping-center-debt-permanent-loan-fixed-debt-equity-2026-09</guid>
+      <category>Northmarq</category>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] CVS Pharmacy - Tampa, FL</title>
+      <link>https://www.northmarq.com/transactions/cvs-pharmacy-tampa-fl-sale-2026-10</link>
+      <description>Sale — Tampa, FL — $6,900,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/cvs-pharmacy-tampa-fl-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Chambers Reserve</title>
+      <link>https://www.northmarq.com/transactions/chambers-reserve-debt-permanent-loan-fixed-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed — Lacey, WA — $25,500,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/chambers-reserve-debt-permanent-loan-fixed-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Reside on Jackson</title>
+      <link>https://www.northmarq.com/transactions/reside-jackson-debt-equity-2026-10</link>
+      <description>Debt, Debt &amp; Equity — Chicago, IL — $24,700,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/reside-jackson-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] The Jasmine Apts</title>
+      <link>https://www.northmarq.com/transactions/jasmine-apts-debt-bridge-loan-debt-equity-sale-2026-10</link>
+      <description>Debt, Bridge Loan, Debt &amp; Equity, Sale — Dallas, TX — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/jasmine-apts-debt-bridge-loan-debt-equity-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Ardor on the Bluffs</title>
+      <link>https://www.northmarq.com/transactions/ardor-bluffs-debt-equity-2026-10</link>
+      <description>Debt &amp; Equity — Minneapolis, MN — $50,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/ardor-bluffs-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Kernersville Industrial Property</title>
+      <link>https://www.northmarq.com/transactions/kernersville-industrial-property-debt-debt-equity-sale-2026-10</link>
+      <description>Debt, Debt &amp; Equity, Sale — Kernersville, NC — $26,300,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/kernersville-industrial-property-debt-debt-equity-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Vanowen Apartments</title>
+      <link>https://www.northmarq.com/transactions/vanowen-apartments-sale-2026-10</link>
+      <description>Sale — Van Nuys, CA — $5,250,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/vanowen-apartments-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Quail Run</title>
+      <link>https://www.northmarq.com/transactions/quail-run-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Moscow Mills, MO — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/quail-run-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Strong Station + The Crossings of Hoover</title>
+      <link>https://www.northmarq.com/transactions/strong-station-crossings-hoover-debt-equity-2026-10</link>
+      <description>Debt &amp; Equity — Madison, AL — $20,140,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/strong-station-crossings-hoover-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Lahaina Portfolio (Gateway &amp; Cannery)</title>
+      <link>https://www.northmarq.com/transactions/lahaina-portfolio-gateway-cannery-sale-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity, Sale — Lahaina, HI — $155,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/lahaina-portfolio-gateway-cannery-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] The Standard at CityLine</title>
+      <link>https://www.northmarq.com/transactions/standard-cityline-debt-debt-equity-2026-10</link>
+      <description>Debt, Debt &amp; Equity — Richardson, TX — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/standard-cityline-debt-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 11528 Ventura Blvd &amp; 2908 Nebraska Ave</title>
+      <link>https://www.northmarq.com/transactions/11528-ventura-blvd-2908-nebraska-ave-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Los Angeles, CA — $5,400,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/11528-ventura-blvd-2908-nebraska-ave-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Preakness Apartments</title>
+      <link>https://www.northmarq.com/transactions/preakness-apartments-sale-2026-10</link>
+      <description>Sale — Lexington, KY — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/preakness-apartments-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Canyon Ridge Plaza</title>
+      <link>https://www.northmarq.com/transactions/canyon-ridge-plaza-sale-2026-10</link>
+      <description>Sale — Kent, WA — $19,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/canyon-ridge-plaza-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Graham Companies Industrial Portfolio</title>
+      <link>https://www.northmarq.com/transactions/graham-companies-industrial-portfolio-debt-debt-equity-2026-10</link>
+      <description>Debt, Debt &amp; Equity — Miami Lakes, FL — $85,000,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/graham-companies-industrial-portfolio-debt-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] 215 -10 Hempstead Ave</title>
+      <link>https://www.northmarq.com/transactions/215-10-hempstead-ave-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Queens Village, NY — $1,800,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/215-10-hempstead-ave-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] SoCal 6-Property Multifamily Portfolio</title>
+      <link>https://www.northmarq.com/transactions/socal-6-property-multifamily-portfolio-debt-bridge-loan-2026-10</link>
+      <description>Debt, Bridge Loan — San Francisco, CA — $95,800,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/socal-6-property-multifamily-portfolio-debt-bridge-loan-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Lowe's Ground Lease</title>
+      <link>https://www.northmarq.com/transactions/lowes-ground-lease-sale-2026-10</link>
+      <description>Sale — Kent, WA — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/lowes-ground-lease-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] The Bend Apts</title>
+      <link>https://www.northmarq.com/transactions/bend-apts-sale-2026-10</link>
+      <description>Sale — Clarksville, IN — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/bend-apts-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Meadowbrook Apts</title>
+      <link>https://www.northmarq.com/transactions/meadowbrook-apartments-land-sale-2026-10</link>
+      <description>Sale — Lawrence, KS — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/meadowbrook-apartments-land-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Riviera Beach Industrial Property</title>
+      <link>https://www.northmarq.com/transactions/riviera-beach-industrial-property-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Riviera Beach, FL — $8,200,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/riviera-beach-industrial-property-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] Jacksonville Industrial Buildings</title>
+      <link>https://www.northmarq.com/transactions/jacksonville-industrial-buildings-debt-permanent-loan-fixed-debt-equity-2026-10</link>
+      <description>Debt, Permanent Loan - Fixed, Debt &amp; Equity — Jacksonville, FL — $8,250,000</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/jacksonville-industrial-buildings-debt-permanent-loan-fixed-debt-equity-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Northmarq] The Robert Browning Apts</title>
+      <link>https://www.northmarq.com/transactions/robert-browning-apartments-sale-2026-10</link>
+      <description>Sale — Kansas City, MO — Undisclosed</description>
+      <guid isPermaLink="false">https://www.northmarq.com/transactions/robert-browning-apartments-sale-2026-10</guid>
+      <category>Northmarq</category>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
